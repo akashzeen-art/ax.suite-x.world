@@ -1,0 +1,71 @@
+export const PRODUCT_THEMES = {
+  1: {
+    id: "vpn",
+    mode: "dark",
+    bg: "linear-gradient(165deg, #050b18 0%, #0a1628 45%, #061220 100%)",
+    orb1: "radial-gradient(circle, rgba(59,130,246,0.22) 0%, transparent 70%)",
+    orb2: "radial-gradient(circle, rgba(139,92,246,0.14) 0%, transparent 70%)",
+    accent: "#3b82f6",
+    accent2: "#22d3ee",
+    accent3: "#8b5cf6",
+    glow: "rgba(59,130,246,0.38)",
+    btnGradient: "linear-gradient(135deg, #2563eb, #7c3aed)",
+    headlineGradient: "linear-gradient(90deg, #3b82f6, #22d3ee)",
+    grid: true,
+    stars: true,
+  },
+  2: {
+    id: "antivirus",
+    mode: "dark",
+    bg: "linear-gradient(165deg, #120404 0%, #2a0808 50%, #1a0505 100%)",
+    orb1: "radial-gradient(circle, rgba(239,68,68,0.28) 0%, transparent 70%)",
+    orb2: "radial-gradient(circle, rgba(185,28,28,0.14) 0%, transparent 70%)",
+    accent: "#ef4444",
+    accent2: "#f87171",
+    accent3: "#dc2626",
+    glow: "rgba(239,68,68,0.38)",
+    btnGradient: "linear-gradient(135deg, #dc2626, #ef4444)",
+    headlineGradient: "linear-gradient(90deg, #ef4444, #fca5a5)",
+    grid: true,
+  },
+  3: {
+    id: "wifi",
+    mode: "light",
+    bg: "linear-gradient(165deg, #eef2ff 0%, #f5f3ff 45%, #ecfeff 100%)",
+    orb1: "radial-gradient(circle, rgba(79,70,229,0.16) 0%, transparent 70%)",
+    orb2: "radial-gradient(circle, rgba(6,182,212,0.14) 0%, transparent 70%)",
+    accent: "#4f46e5",
+    accent2: "#06b6d4",
+    accent3: "#818cf8",
+    glow: "rgba(79,70,229,0.28)",
+    btnGradient: "linear-gradient(135deg, #4f46e5, #06b6d4)",
+    headlineGradient: "linear-gradient(90deg, #4f46e5, #06b6d4)",
+    grid: true,
+  },
+};
+
+export const OTT_RAINBOW = "linear-gradient(90deg, #ef4444, #f97316, #eab308, #22c55e, #3b82f6, #8b5cf6, #ec4899)";
+
+export const PRODUCT_EXTRA = {
+  1: {
+    stats: [["8", "Servers"], ["4", "Continents"], ["Windows", "& Android"], ["AES-256", "Encryption"]],
+    liveLabel: "WINDOWS • ANDROID",
+    icons: ["🔒", "🌍", "💻", "📱"],
+    iconLabels: ["Encrypted", "Global", "Windows", "Android"],
+    badge: "● 8 SERVERS • 4 CONTINENTS",
+  },
+  2: {
+    stats: [["Windows", "Only"], ["99.98%", "Detection"], ["24/7", "Scanning"], ["0", "Breaches"]],
+    liveLabel: "🛡️ Windows Shield Active",
+    icons: ["🦠", "🔍", "🚫", "🔄"],
+    iconLabels: ["Block", "Deep Scan", "Firewall", "Auto Update"],
+    badge: "WINDOWS PROTECTION",
+  },
+  3: {
+    stats: [["Windows", "App"], ["Android", "App"], ["1", "Plan"], ["24/7", "Uptime"]],
+    liveLabel: "🟢 Windows & Android",
+    icons: ["📶", "💻", "📱", "🪟"],
+    iconLabels: ["Extend", "Windows", "Android", "One Plan"],
+    badge: "ONE PLAN • ALL FEATURES",
+  },
+};
